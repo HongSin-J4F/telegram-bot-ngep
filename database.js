@@ -53,7 +53,7 @@ async function initializeDatabase() {
 
             user_id TEXT NOT NULL,
 
-            created_at TIMESTAMP
+            created_at TIMESTAMPTZ
                 DEFAULT CURRENT_TIMESTAMP,
 
             FOREIGN KEY (team_id)
